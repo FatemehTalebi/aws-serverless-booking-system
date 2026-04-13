@@ -1,0 +1,31 @@
+# AWS Serverless Booking System
+
+A serverless booking application built with AWS services.  
+Users can submit booking requests through a web interface, which are processed by AWS Lambda and stored in DynamoDB.
+
+---
+
+## Architecture
+
+User → Frontend → API Gateway → Lambda → DynamoDB
+
+---
+
+## Technologies
+
+- HTML, CSS, JavaScript  
+- Python (AWS Lambda)  
+- API Gateway  
+- DynamoDB  
+- IAM  
+- Serverless Architecture  
+
+---
+
+## Features
+
+- Submit booking requests  
+- Input validation  
+- Prevent duplicate bookings  
+- Store data in DynamoDB  
+
